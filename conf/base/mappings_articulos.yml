@@ -650,6 +650,8 @@ articulos_publicacion:
     nro. 16,5, rollo por 200 metros
   ALAMBRE DE PÚAS NO. 16,5_PROALAMBRES S.A._NA_ROLLO|METRO|400|0|0: Alambre de púas
     nro. 16,5, rollo por 400 metros
+  ALAMBRE DE PÚAS NO. 16,5_PROALCO BEKAERT_MOTTO_ROLLO|METRO|100|0|0: Alambre de púas
+    nro. 16,5, rollo por 100 metros
   ALAMBRE DE PÚAS NO. 16,5_PROALCO BEKAERT_MOTTO_ROLLO|METRO|200|0|0: Alambre de púas
     nro. 16,5, rollo por 200 metros
   ALAMBRE DE PÚAS NO. 16,5_PROALCO BEKAERT_MOTTO_ROLLO|METRO|400|0|0: Alambre de púas
@@ -1538,6 +1540,7 @@ articulos_publicacion:
   BANDEJA TEST MASTITIS_PLASTICATES_TA 1842_UNIDAD|UNIDAD|1|0|0: Bandeja test mastitis,
     unidad
   BARRA 14 LIBRAS_BELLOTA_5989-14_UNIDAD|UNIDAD|1|0|0: Barra 14 libras, unidad
+  BARRA 14 LIBRAS_FORTE_NA_UNIDAD|UNIDAD|1|0|0: Barra 14 libras, unidad
   BARRA 14 LIBRAS_HERRAGRO_3205_UNIDAD|UNIDAD|1|0|0: Barra 14 libras, unidad
   BARRA 14 LIBRAS_INCOLMA_COLIMA_UNIDAD|UNIDAD|1|0|0: Barra 14 libras, unidad
   BARRA 16 LIBRAS_BELLOTA_5989-16_UNIDAD|UNIDAD|1|0|0: Barra 16 libras, unidad
@@ -2449,6 +2452,8 @@ articulos_publicacion:
   CANTINA LECHERA ALUMINIO 40 LITROS TAPA CAUCHO_ISALAC_NA_UNIDAD|UNIDAD|1|0|0: Cantina
     lechera aluminio 40 litros tapa caucho, unidad
   CANTINA LECHERA ALUMINIO 40 LITROS TAPA CAUCHO_TROPICAL_NA_UNIDAD|UNIDAD|1|0|0: Cantina
+    lechera aluminio 40 litros tapa caucho, unidad
+  CANTINA LECHERA ALUMINIO 40 LITROS TAPA CAUCHO_Z-MILK_NA_UNIDAD|UNIDAD|1|0|0: Cantina
     lechera aluminio 40 litros tapa caucho, unidad
   CANTINA LECHERA ALUMINIO 40 LITROS_TROPICAL_CIERRE HERMÉTICO_UNIDAD|UNIDAD|1|0|0: Cantina
     lechera aluminio 40 litros cierre hermético, unidad
@@ -7855,6 +7860,10 @@ articulos_publicacion:
     centímetros cúbicos
   MAC-TYLO 200_KYROVET LABORATORIES S.A._4852_FRASCO|CC|50|0|0: Tilosina 200, 50 centímetros
     cúbicos
+  MACHETE 3 CANALES NO. 18_HERRAGRO_NA_UNIDAD|UNIDAD|1|0|0: Machete 3 canales nro.
+    18, unidad
+  MACHETE 3 CANALES NO. 20_HERRAGRO_NA_UNIDAD|UNIDAD|1|0|0: Machete 3 canales nro.
+    20, unidad
   MACHETE 3 CANALES NO. 20_TREFILADOS DE COLOMBIA S.A._NA_UNIDAD|UNIDAD|1|0|0: Machete
     3 canales nro. 20, unidad
   MACHETE BARRIGÓN NO. 20_HERRAGRO_1500-20_UNIDAD|UNIDAD|1|0|0: Machete barrigón nro.
@@ -9425,6 +9434,7 @@ articulos_publicacion:
   PALA HUILA_INCOLMA_COLIMA_UNIDAD|UNIDAD|1|0|0: Pala Huila, unidad
   PALA REDONDA NO. 2_BELLOTA_5560-2_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
   PALA REDONDA NO. 2_FORTE_CON CABO_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
+  PALA REDONDA NO. 2_FORTE_SIN CABO_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
   PALA REDONDA NO. 2_HERRAGRO_6056-20_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
   PALA REDONDA NO. 2_INCOLMA_COLIMA_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
   PALA REDONDA NO. 2_INCOLMA_COLLINS_UNIDAD|UNIDAD|1|0|0: Pala redonda nro. 2, unidad
@@ -10747,6 +10757,8 @@ articulos_publicacion:
     22 dientes sin cabo, unidad
   RASTRILLO PLÁSTICO 25 DIENTES_HERRAGRO_1325_UNIDAD|UNIDAD|1|0|0: Rastrillo plástico
     25 dientes, unidad
+  RASTRILLO PLÁSTICO 26 DIENTES_BELLOTA_NA_UNIDAD|UNIDAD|1|0|0: Rastrillo plástico
+    26 dientes, unidad
   'RASTRILLO_CULTIVO: NA|UNIDAD: HORA/MAQUINA|': Rastrillo, hora/máquina
   'RASTRILLO_CULTIVO: NA|UNIDAD: PASE/HECTAREA|': Rastrillo, pase/hectárea
   RAZA TERNERAS_BULTO|KILOGRAMO|40|0|0: Terneras, 40 kilogramos
