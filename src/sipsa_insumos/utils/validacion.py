@@ -5,7 +5,8 @@ Sin SAS como referencia, cada mes se valida la consistencia del propio proceso.
 
   1. Configuración  — globals y rutas de los módulos activos apuntan al período.
   2. Insumos        — existen la base liviana y las DIVIPOLA; versión usada
-                      (inicial / ajustada) y checksum frente a OneDrive.
+                      (inicial / ajustada) y, si hay carpeta de OneDrive
+                      configurada, checksum frente a ella.
   3. Ejecución      — las salidas son posteriores a los insumos que usan y
                       salieron de la base vigente (mismo número de filas); si
                       hubo ejecución definitiva, el respaldo preliminar existe
@@ -211,7 +212,7 @@ def validar_periodo(periodo: str | None = None, root: str | Path = ".", guardar:
         carpeta_od = next((d for d in Path(ruta_onedrive).iterdir() if d.is_dir()
                            and _nfc(d.name).upper().startswith(f"{mes}. {_NOMBRES[mes - 1]}")
                            and d.name.endswith(periodo[3:])), None)
-    if not carpeta_od:
+    if ruta_onedrive and not carpeta_od:
         r.add("Insumos", "—", "Carpeta del período en OneDrive", "alerta",
               "no se encontró; no se comparan checksums")
     maestro = ruta_vigente(raw / f"DIVIPOLA {periodo}" / "DIVIPOLA.xlsx")

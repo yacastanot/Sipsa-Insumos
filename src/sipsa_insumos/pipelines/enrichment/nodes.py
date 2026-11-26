@@ -121,7 +121,8 @@ def actualizar_mappings_divipola(
     ]
     for hoja_articulo in hojas_nombre:
         df = pd.read_excel(archivo_divipola_grupos, sheet_name=hoja_articulo)
-        col_llave = next((c for c in df.columns if "unmed" in str(c).lower() or "casacomer" in str(c).lower()), None)
+        col_llave = next((c for c in df.columns if "unmed" in str(c).lower() or "casacomer" in str(c).lower()
+                          or "caracte" in str(c).lower()), None)
         col_nombre = next(
             (c for c in df.columns if any(k in str(c).lower() for k in ("nombre", "publica", "product"))),
             None,
@@ -136,9 +137,15 @@ def actualizar_mappings_divipola(
             continue
         if tipo_llave == "casacom_ica_unmed" and "casacomer" not in str(col_llave).lower():
             continue
+        # Módulos caracte (Arriendos): la columna articulo_caracte ya es la
+        # LLAVE_ARTICULO de la base liviana (ARTÍCULO_CARACTERÍSTICA) en mayúsculas.
+        es_caracte = "caracte" in str(col_llave).lower()
         if col_llave and col_nombre:
             for _, row in df.iterrows():
-                llave = parsear_llave_divipola(row[col_llave], tipo_llave)
+                if es_caracte:
+                    llave = str(row[col_llave]).strip().upper() if pd.notna(row[col_llave]) else ""
+                else:
+                    llave = parsear_llave_divipola(row[col_llave], tipo_llave)
                 if not llave:
                     continue
                 r = _registrar(articulos_dict, vistos_art, llave, str(row[col_nombre]).strip())
