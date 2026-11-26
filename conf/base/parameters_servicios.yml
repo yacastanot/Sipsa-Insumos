@@ -1,8 +1,8 @@
 servicios:
   modulo: "SERVICIOS"
-  archivo_liviana: "data/01_raw/AGO2026/BASES LIVIANAS AGO2026/Servicios ago 2026.xlsx"
+  archivo_liviana: "data/01_raw/NOV2026/BASES LIVIANAS NOV2026/Servicios nov 2026.xlsx"
   hoja_liviana: "Información Insumos"
-  archivo_divipola_grupos: ""   # tipo_modulo=caracte, no soportado aún por actualizar_mappings_divipola
+  archivo_divipola_grupos: "data/01_raw/NOV2026/DIVIPOLA NOV2026/divipola servicios nov 2026.xlsx"   # hoja articulo: articulo_caracte → nombre de publicación
   tipo_modulo: "caracte"
   tipo_llave: "unmed"
   min_n: 2

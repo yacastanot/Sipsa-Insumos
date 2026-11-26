@@ -43,6 +43,7 @@ articulos_publicacion:
   A-MICSUR_AGROEXPORT DE COLOMBIA LTDA._2631_FRASCO|LITRO|1|0|0: A-Micsur, 1 litro
   A-MICSUR_FRASCO|LITRO|1|0|0: A-Micsur, 1 litro
   ABAFED 18 EC_FEDEARROZ_2541_FRASCO|LITRO|1|0|0: Abafed 18 Ec, 1 litro
+  ABAFED 18 EC_FEDEARROZ_PL0016262023_FRASCO|LITRO|1|0|0: Abafed 18 Ec, 1 litro
   ABAFED 18 EC_FRASCO|LITRO|1|0|0: Abafed 18 Ec, 1 litro
   ABAMECAL_ARYSTA LIFESCIENCE COLOMBIA S.A._17_FRASCO|LITRO|1|0|0: Abamecal, 1 litro
   ABAMECAL_FRASCO|LITRO|1|0|0: Abamecal, 1 litro
@@ -1129,6 +1130,7 @@ articulos_publicacion:
   APIO TALL UTHA E.S_TARRO|GRAMO|454|0|0: Apio Tall Utha E.S, 454 gramos
   AQUA FULL_BOLSA|KILOGRAMO|1|0|0: Aquafull, 1 kilogramo
   AQUA FULL_CAMPOFERT S.A.S._CO0000762022_BOLSA|KILOGRAMO|1|0|0: Aquafull, 1 kilogramo
+  AQUAFULL_CAMPOFERT S.A.S._CO0000762022_BOLSA|KILOGRAMO|1|0|0: Aquafull, 1 kilogramo
   AQUAN VET_COMPAÑIA CALIFORNIA S.A._4168_FRASCO|CC|30|0|0: Aquan Vet, 30 centímetros
     cúbicos
   AQUAN VET_FRASCO|CC|30|0|0: Aquan Vet, 30 centímetros cúbicos
@@ -2733,6 +2735,8 @@ articulos_publicacion:
   CEBOLLÍN TOKIO LONG WHITE_BOLSA|GRAMO|454|0|0: Cebollín Tokio Long White, 454 gramos
   CEBOLLÍN TOKIO LONG WHITE_SEMILLAS LERL_NA_BOLSA|GRAMO|454|0|0: Cebollín Tokio Long
     White, 454 gramos
+  CEFALEXINA 200 OVER_ORGANIZACIÓN VETERINARIA REGIONAL S.R.L. OVER._7190_FRASCO|CC|100|0|0: Cefalexina
+    200, 100 centímetros cúbicos
   CEFEXIM_LABORATORIOS CHALVER DE COLOMBIA S.A.S._6342_SOBRE / PAPELETA|GRAMO|30|0|0: Cefexim,
     30 gramos
   CEFEXIM_SOBRE / PAPELETA|GRAMO|30|0|0: Cefexim, 30 gramos
@@ -2866,8 +2870,10 @@ articulos_publicacion:
     Pic hembra-macho 45 días, unidad
   'CERDO_CANTIDAD: 1 UNIDAD|EDAD-TAMAÑO: 45 DÍAS|PRESENTACION: UNIDAD|RAZA - LÍNEA GENÉTICA: PIETRAN|SEXO: HEMBRA-MACHO|': Cerdo
     Pietran hembra-macho 45 días, unidad
+  CERILLO SL_DUWEST COLOMBIA S.A.S_PL0017792023_FRASCO|LITRO|1|0|0: Paraquat 200 Sl,
+    1 litro
   CERILLO SL_FRASCO|LITRO|1|0|0: Cerillo Sl, 1 litro
-  CERILLO SL_SYNGENTA S.A._279_FRASCO|LITRO|1|0|0: Cerillo Sl, 1 litro
+  CERILLO SL_SYNGENTA S.A._279_FRASCO|LITRO|1|0|0: Paraquat 200 Sl, 1 litro
   CEROSTRESS_FRASCO|CC|500|0|0: Cerostress, 500 centímetros cúbicos
   CEROSTRESS_FRASCO|LITRO|1|0|0: Cerostress, 1 litro
   CEROSTRESS_MICROFERTISA S.A._4675_FRASCO|CC|500|0|0: Cerostress, 500 centímetros
@@ -3117,6 +3123,8 @@ articulos_publicacion:
   CIPERTOP_AEROSOL|CC|375|0|0: Cipertop, 375 centímetros cúbicos
   CIPERTOP_BIOSTAR PHARMACEUTICAL S.A._9233_AEROSOL|CC|375|0|0: Cipertop, 375 centímetros
     cúbicos
+  CIROMAZELL 75 WP_ZELL CHEMIE COLOMBIA_PL0010902023_BOLSA|GRAMO|250|0|0: Ciromazell
+    75 Wp, 250 gramos
   CIROMEX BRIO GQA 400 SC_FRASCO|CC|100|0|0: Ciromex Brio GQA 400 Sc, 100 centímetros
     cúbicos
   CIROMEX BRIO GQA 400 SC_FRASCO|CC|200|0|0: Ciromex Brio GQA 400 Sc, 200 centímetros
@@ -3170,6 +3178,8 @@ articulos_publicacion:
   CLOMAFED EC_FRASCO|LITRO|1|0|0: Clomafed Ec, 1 litro
   CLOMAFED EC_GALÓN|LITRO|20|0|0: Clomafed Ec, 20 litros
   CLOMAFED EC_GARRAFA|LITRO|4|0|0: Clomafed Ec, 4 litros
+  CLOMAZONE 360 CS-DVA_DVA DE COLOMBIA LTDA._PL0016822023_FRASCO|LITRO|1|0|0: Clomazone
+    360 Cs, 1 litro
   CLOMAZONE DIABONOS 480 EC_DIABONOS S.A._PL0001152024_FRASCO|LITRO|1|0|0: Clomazone
     480 Ec, 1 litro
   CLOMAZONE DIABONOS 480 EC_FRASCO|LITRO|1|0|0: Clomazone 480 Ec, 1 litro
@@ -3957,6 +3967,7 @@ articulos_publicacion:
     Metil 600 Wg, 20 gramos
   CROPLIFT_FRASCO|LITRO|1|0|0: CropLift, 1 litro
   CROPLIFT_YARA COLOMBIA S.A._10506_FRASCO|LITRO|1|0|0: CropLift, 1 litro
+  CRÍA CERDOS GESTACIÓN_SOLLA_12117_BULTO|KILOGRAMO|40|0|0: Cerdas Gestación, 40 kilogramos
   CRÍA CERDOS LACTANCIA PRIMERIZAS_BULTO|KILOGRAMO|40|0|0: Cerdas Lactancia, 40 kilogramos
   CRÍA CERDOS LACTANCIA PRIMERIZAS_SOLLA_9918_BULTO|KILOGRAMO|40|0|0: Cerdas Lactancia,
     40 kilogramos
@@ -4095,6 +4106,8 @@ articulos_publicacion:
     cúbicos
   DANADIM PROGRESS 400 EC_CHEMINOVA AGRO DE COLOMBIA S.A._772_FRASCO|LITRO|1|0|0: Danadim
     Progress 400 Ec, 1 litro
+  DANADIM PROGRESS 400 EC_FMC COLOMBIA S.A.S._772_FRASCO|LITRO|1|0|0: Danadim Progress
+    400 Ec, 1 litro
   DANADIM PROGRESS 400 EC_FRASCO|LITRO|1|0|0: Danadim Progress 400 Ec, 1 litro
   DAP - FOSFATO DIAMÓNICO 18-46-0_AGROINSUMOS DEL CAFE S.A._2192_BULTO|KILOGRAMO|50|0|0: Fosfato
     Diamónico (DAP) 18-46-0, 50 kilogramos
@@ -4179,6 +4192,7 @@ articulos_publicacion:
   DESARROLLO R_LABORATORIOS MV LTDA._7868_FRASCO|CC|500|0|0: Desarrollo R, 500 centímetros
     cúbicos
   'DESBROZADORA_CULTIVO: NA|UNIDAD: HORA/MAQUINA|': Desbrozadora, hora/máquina
+  'DESBROZADORA_CULTIVO: NA|UNIDAD: PASE/HECTAREA|': Desbrozadora, pase/hectárea
   DESINFLAMON INYECTABLE_COMPAÑIA CALIFORNIA S.A._3779_FRASCO|CC|10|0|0: Desinflamon
     Inyectable, 10 centímetros cúbicos
   DESINFLAMON INYECTABLE_FRASCO|CC|10|0|0: Desinflamon Inyectable, 10 centímetros
@@ -4939,6 +4953,8 @@ articulos_publicacion:
   EVITO-T_UPL COLOMBIA S.A.S._PL0019092023_FRASCO|LITRO|1|0|0: Evito-T, 1 litro
   EVO 18-18-18-1(MGO)_BULTO|KILOGRAMO|50|0|0: 18-18-18-1(Mg), 50 kilogramos
   EVO 18-18-18-1(MGO)_EVOAGRO NUTRICIÓN S.A.S._13555_BULTO|KILOGRAMO|50|0|0: 18-18-18-1(Mg),
+    50 kilogramos
+  EVO GUARDIAN S MZ(40-0-0-6S)_EVOAGRO NUTRICIÓN S.A.S._13795_BULTO|KILOGRAMO|50|0|0: 40-0-0-6(S),
     50 kilogramos
   EVOFERT FOTO ACTIV_FRASCO|LITRO|1|0|0: Evofert Foto Activ, 1 litro
   EVOFERT FOTO ACTIV_GREEN CROP S.A.S._12816_FRASCO|LITRO|1|0|0: Evofert Foto Activ,
@@ -6051,6 +6067,8 @@ articulos_publicacion:
     50 centímetros cúbicos
   GESTAVEC 25_FRASCO|CC|10|0|0: Gestavec 25, 10 centímetros cúbicos
   GESTAVEC 25_VECOL S.A._1802_FRASCO|CC|10|0|0: Gestavec 25, 10 centímetros cúbicos
+  GIBGRO 10% SP_SUMITOMO CHEMICAL COLOMBIA S.A.S._3455_SOBRE / PAPELETA|GRAMO|10|0|0: Gibgro
+    10% Sp, 10 gramos
   GLIFOCAFE_ARYSTA LIFESCIENCE COLOMBIA S.A._2460_FRASCO|LITRO|1|0|0: Glifosato 480
     Sl, 1 litro
   GLIFOCAFE_ARYSTA LIFESCIENCE COLOMBIA S.A._2460_GALÓN|LITRO|20|0|0: Glifosato 480
@@ -7450,6 +7468,10 @@ articulos_publicacion:
     250 centímetros cúbicos
   KETOSOL B12 SFC_LABORATORIOS SFC LTDA._10402_FRASCO|CC|50|0|0: Ketosol B12 SFC,
     50 centímetros cúbicos
+  KETSEI 280 SL_BIOFERPLANTAS COLOMBIA S.A.S_PL0000172026_FRASCO|LITRO|1|0|0: Glufosinato
+    de Amonio 280 Sl, 1 litro
+  KETSEI 280 SL_BIOFERPLANTAS COLOMBIA S.A.S_PL0000172026_GARRAFA|LITRO|4|0|0: Glufosinato
+    de Amonio 280 Sl, 4 litros
   KIESERITA 0-0-0-25(MGO)-20(S)_BULTO|KILOGRAMO|50|0|0: Sulfato de Magnesio 0-0-0-25(MgO)-20(S),
     50 kilogramos
   KIESERITA 0-0-0-25(MGO)-20(S)_C.I. DE AZÚCARES Y MIELES S.A._9114_BULTO|KILOGRAMO|50|0|0: Sulfato
@@ -7560,6 +7582,8 @@ articulos_publicacion:
   LANNATE SL_CLABEREP S.A.S._PL0012652023_FRASCO|LITRO|1|0|0: Lannate Sl, 1 litro
   LANNATE SL_DU PONT DE COLOMBIA S.A._2000_FRASCO|LITRO|1|0|0: Lannate Sl, 1 litro
   LANNATE SL_FRASCO|LITRO|1|0|0: Lannate Sl, 1 litro
+  LANZADOR SC_ADAMA ANDINA B.V. SUCURSAL COLOMBIA_PL0004402024_FRASCO|LITRO|1|0|0: Lanzador
+    Sc, 1 litro
   LANZADOR SC_ADAMA COLOMBIA S.A.S_1036_FRASCO|LITRO|1|0|0: Lanzador Sc, 1 litro
   LANZADOR SC_FRASCO|LITRO|1|0|0: Lanzador Sc, 1 litro
   LARVIN 375 SC_BAYER S.A._2410_FRASCO|LITRO|1|0|0: Larvin 375 Sc, 1 litro
@@ -8549,6 +8573,8 @@ articulos_publicacion:
   MOLLUSTOP MATABABOSA GR_BOLSA|GRAMO|500|0|0: Mollustop Matababosa Gr, 500 gramos
   MOLLUSTOP MATABABOSA GR_SUPERABONO S.A.S_PL0000872025_BOLSA|GRAMO|500|0|0: Mollustop
     Matababosa Gr, 500 gramos
+  MONDOR 50 SG_CS AGRIBUSINESS_PL0003622022_BOLSA|GRAMO|500|0|0: Mondor 50 Sg, 500
+    gramos
   MONTANA_AGROSER S.A._3142_FRASCO|CC|250|0|0: Montana, 250 centímetros cúbicos
   MONTANA_AGROSER S.A._3142_FRASCO|LITRO|1|0|0: Montana, 1 litro
   MONTANA_FRASCO|CC|250|0|0: Montana, 250 centímetros cúbicos
@@ -8922,6 +8948,8 @@ articulos_publicacion:
     4 litros
   NUTRIFOS AGROFERT-K_FRASCO|LITRO|1|0|0: Nutrifos Agrofert-K, 1 litro
   NUTRIFOS AGROFERT-K_GARRAFA|LITRO|4|0|0: Nutrifos Agrofert-K, 4 litros
+  NUTRIHUMUS AGRISAN_EMDINA COLOMBIA_3856_FRASCO|LITRO|1|0|0: Nutrihumus Agrisan,
+    1 litro
   NUTRILAC_FRASCO|CC|500|0|0: Nutrilac, 500 centímetros cúbicos
   NUTRILAC_LABORATORIOS ACOTIR LTDA._7327_FRASCO|CC|500|0|0: Nutrilac, 500 centímetros
     cúbicos
@@ -9105,6 +9133,7 @@ articulos_publicacion:
   OX 200 LA_MEGAVET S.A.S._9368_FRASCO|CC|500|0|0: Oxitetraciclina 200 LA, 500 centímetros
     cúbicos
   OXAFED 250 EC_FEDEARROZ_281_GALÓN|LITRO|20|0|0: Oxafed 250 Ec, 20 litros
+  OXAFED 250 EC_FEDEARROZ_281_GARRAFA|LITRO|4|0|0: Oxafed 250 Ec, 4 litros
   OXAFED 250 EC_GALÓN|LITRO|20|0|0: Oxafed 250 Ec, 20 litros
   OXAFED 380 SC_FEDEARROZ_371_GALÓN|LITRO|20|0|0: Oxafed 380 Sc, 20 litros
   OXAFED 380 SC_FEDEARROZ_371_GARRAFA|LITRO|4|0|0: Oxafed 380 Sc, 4 litros
@@ -10722,6 +10751,8 @@ articulos_publicacion:
   'RASTRILLO_CULTIVO: NA|UNIDAD: PASE/HECTAREA|': Rastrillo, pase/hectárea
   RAZA TERNERAS_BULTO|KILOGRAMO|40|0|0: Terneras, 40 kilogramos
   RAZA TERNERAS_CONCENTRADOS RAZA_9665_BULTO|KILOGRAMO|40|0|0: Terneras, 40 kilogramos
+  REBBIEN 50 WP_RAINBOW AGROSCIENCES S.A.S._PL0004652024_SOBRE / PAPELETA|GRAMO|120|0|0: Rebbien
+    50 Wp, 120 gramos
   REBROTE_BOLSA|KILOGRAMO|1|0|0: Rebrote, 1 kilogramo
   REBROTE_CAMPOFERT S.A.S._7510_BOLSA|KILOGRAMO|1|0|0: Rebrote, 1 kilogramo
   REBROTE_CAMPOFERT S.A.S._7510_SACO|KILOGRAMO|10|0|0: Rebrote, 10 kilogramos
@@ -11035,6 +11066,8 @@ articulos_publicacion:
   SCORE 250 EC_SYNGENTA S.A._PL0017592023_FRASCO|CC|250|0|0: Score 250 Ec, 250 centímetros
     cúbicos
   SCORE 250 EC_SYNGENTA S.A._PL0017592023_FRASCO|LITRO|1|0|0: Score 250 Ec, 1 litro
+  SECADOR_MERCAVET LTDA._6078_CAJA DE CARTÓN|JERINGA|4|CC|10: Secador, 4 jeringas/10
+    centímetros cúbicos
   SECAMAS_CAJA DE CARTÓN|JERINGA|4|CC|10: Secamas, 4 jeringas/10 centímetros cúbicos
   SECAMAS_CAJA DE CARTÓN|JERINGA|4|CC|10_COLVET S.A._3759: Secamas, 4 jeringas/10
     centímetros cúbicos
@@ -11086,6 +11119,8 @@ articulos_publicacion:
   SERENADE 1,34 SC_FRASCO|LITRO|1|0|0: Serenade 1,34 Sc, 1 litro
   SERENADE 1,34 SC_GALÓN|LITRO|20|0|0: Serenade 1,34 Sc, 20 litros
   SERENADE 1,34 SC_GARRAFA|LITRO|5|0|0: Serenade 1,34 Sc, 5 litros
+  SEROK WP_INTEROC S.A. SUCURSAL COLOMBIA_PL0004992023_BOLSA|GRAMO|250|0|0: Serok
+    Wp, 250 gramos
   SERVIMEC GOLD_FRASCO|CC|100|0|0: Ivermectina 3,15%, 100 centímetros cúbicos
   SERVIMEC GOLD_FRASCO|CC|200|0|0: Ivermectina 3,15%, 200 centímetros cúbicos
   SERVIMEC GOLD_FRASCO|CC|500|0|0: Ivermectina 3,15%, 500 centímetros cúbicos
@@ -11201,6 +11236,7 @@ articulos_publicacion:
     4 litros
   SKYP 5 SC_FRASCO|LITRO|1|0|0: Skyp 5 Sc, 1 litro
   SKYP 5 SC_QUIMICOS OMA S.A._385_FRASCO|LITRO|1|0|0: Skyp 5 Sc, 1 litro
+  SKYP 5 SC_QUIMICOS OMA S.A._PL0005742023_FRASCO|LITRO|1|0|0: Skyp 5 Sc, 1 litro
   SM6_FRASCO|LITRO|1|0|0: Sm6, 1 litro
   SM6_PLYMAG COLOMBIA S.A.S_10882_FRASCO|LITRO|1|0|0: Sm6, 1 litro
   SMART CALCIO_CAMPOFERT S.A.S._11889_FRASCO|LITRO|1|0|0: Smart Calcio, 1 litro

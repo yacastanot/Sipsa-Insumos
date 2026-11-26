@@ -1,8 +1,8 @@
 agricolas:
   modulo: "AGRICOLAS"
-  archivo_liviana: "data/01_raw/OCT2026/BASES LIVIANAS OCT2026/Insumos agrícolas oct 2026.xlsx"
+  archivo_liviana: "data/01_raw/NOV2026/BASES LIVIANAS NOV2026/Insumos agrícolas nov 2026.xlsx"
   hoja_liviana: "Información Insumos"
-  archivo_divipola_grupos: "data/01_raw/OCT2026/DIVIPOLA OCT2026/divipola insumos agrícolas oct 2026.xlsx"
+  archivo_divipola_grupos: "data/01_raw/NOV2026/DIVIPOLA NOV2026/divipola insumos agrícolas nov 2026.xlsx"
   tipo_modulo: "estandar"
   tipo_llave: "casacom_ica_unmed"   # SAS cruza Grupo/Nombre por Art_Unmed_Casacomer_ICA completo
   min_n: 2
